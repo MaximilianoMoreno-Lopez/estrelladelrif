@@ -54,7 +54,7 @@ phase: 'Acuerdos y puesta en marcha'
 # OPCIONAL. Lugar concreto. Ciudad, o ciudad y espacio si aporta algo:
 # 'Melilla', 'En linea', 'Melilla, IES Leopoldo Queipo'.
 #
-# El KA154 tiene un solo encuentro presencial, en Getafe (el de Valencia se
+# El KA154 tiene un solo encuentro presencial, en Rascafría, Madrid (el de Valencia se
 # elimino en el convenio, ver la cabecera de src/data/proyectos.ts).
 location: 'Melilla'
 

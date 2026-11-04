@@ -24,6 +24,7 @@ interface Props {
 
 const { proyecto } = Astro.props;
 const ruta = `/proyectos/${proyecto.slug}/`;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
 // Tabla de datos administrativos del proyecto. Se arma en el frontmatter para
 // que el marcado quede en un solo bucle y para que anadir un campo maniana no
@@ -267,6 +268,17 @@ const jsonLd = {
               </dl>
 
               <p class="actividad-descripcion">{actividad.descripcion}</p>
+
+              {actividad.infopack && (
+                <a
+                  class="btn btn-outline actividad-infopack"
+                  href={`${base}${actividad.infopack}`}
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Descargar el infopack (PDF)
+                </a>
+              )}
             </article>
           ))}
         </div>
@@ -595,6 +607,11 @@ const jsonLd = {
     color: var(--tinta-suave);
     font-size: 0.95rem;
     line-height: 1.7;
+  }
+
+  .actividad-infopack {
+    align-self: flex-start;
+    margin-top: 1.25rem;
   }
 
   /* ── Fases ── */

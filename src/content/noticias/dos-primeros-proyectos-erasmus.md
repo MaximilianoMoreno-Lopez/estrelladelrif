@@ -30,7 +30,7 @@ discapacidad.
 
 El consorcio lo forman Estrella del Rif y seis entidades socias, siete entidades
 en total, y prevé 30 participantes directos. Combina trabajo local continuado
-con un encuentro presencial en Getafe, junto al Ayuntamiento, donde los grupos
+con un encuentro presencial en Rascafría (Madrid), donde los grupos
 de los distintos territorios se reúnen para contrastar diagnósticos y preparar
 el diálogo con responsables públicos.
 

@@ -18,9 +18,11 @@
 // El KA154 se aprobo con un ajuste de la Agencia Nacional (convenio
 // 2026-1-ES02-KA154-YOU-000395885, presupuesto version 0003, 10/07/2026): la
 // duracion baja de 10 a 8 meses, se elimina la actividad A1 de Valencia y se
-// mantiene el encuentro A2 de Getafe por su vinculo con el Ayuntamiento, con 20
+// mantiene el encuentro A2 de Madrid por su vinculo con el Ayuntamiento de Getafe, con 20
 // participantes con movilidad, 10 de ellos con menos oportunidades. Esta ficha
-// recoge ya el proyecto ajustado, no el de la solicitud.
+// recoge ya el proyecto ajustado, no el de la solicitud. Las fechas y el lugar del
+// foro (1-4 de diciembre de 2026, Albergue Los Batanes de Rascafria) salen del
+// infopack del encuentro de noviembre de 2026, que cambia lo previsto en Getafe.
 
 export interface Actividad {
   id: string;
@@ -30,6 +32,8 @@ export interface Actividad {
   fechas?: string;
   duracion: string;
   participantes: string;
+  // Ruta del infopack dentro de public/, sin base: la ficha le pone el prefijo.
+  infopack?: string;
   descripcion: string;
 }
 
@@ -99,7 +103,7 @@ export const democraciaSinBarreras: Proyecto = {
   fechasLabel: 'Agosto de 2026 – marzo de 2027',
   duracion: '8 meses',
   estado: 'activo',
-  ambito: 'Nacional, con un encuentro presencial en Getafe',
+  ambito: 'Nacional, con un encuentro presencial en Rascafría (Madrid)',
   badge: 'KA154 · Participación juvenil',
   badgeColor: 'terracota',
   resumen:
@@ -141,9 +145,10 @@ export const democraciaSinBarreras: Proyecto = {
       id: 'YPEVM02',
       tipo: 'Encuentro presencial con movilidad',
       titulo: 'Foro por la democracia inclusiva',
-      lugar: 'Getafe (Madrid), con el Ayuntamiento de Getafe',
+      lugar: 'Albergue Juvenil Los Batanes, Rascafría (Madrid)',
       fechas: 'Del 1 al 4 de diciembre de 2026',
       duracion: '4 días',
+      infopack: '/docs/d-win-infopack-foro.pdf',
       participantes: '20 participantes con movilidad desde los territorios de las entidades socias, 10 de ellos con menos oportunidades',
       descripcion:
         'Aplica todo lo aprendido para diseñar propuestas políticas accesibles y ' +
@@ -238,7 +243,7 @@ export const democraciaSinBarreras: Proyecto = {
     },
     {
       mes: 'Mes 6',
-      titulo: 'Encuentro presencial en Getafe',
+      titulo: 'Encuentro presencial en Rascafría',
       objetivo:
         'Diseñar propuestas políticas accesibles y presentarlas en el foro final.',
       hitos: [
@@ -302,7 +307,7 @@ export const democraciaSinBarreras: Proyecto = {
     },
     {
       nombre: 'Ayuntamiento de Getafe',
-      tipo: 'Organización socia · organismo público local, acoge el encuentro presencial',
+      tipo: 'Organización socia · organismo público local',
       pais: 'España',
     },
   ],
