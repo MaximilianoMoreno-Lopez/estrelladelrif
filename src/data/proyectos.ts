@@ -142,8 +142,8 @@ export const democraciaSinBarreras: Proyecto = {
       tipo: 'Encuentro presencial con movilidad',
       titulo: 'Foro por la democracia inclusiva',
       lugar: 'Getafe (Madrid), con el Ayuntamiento de Getafe',
-      fechas: '27 y 28 de noviembre de 2026',
-      duracion: '2 días',
+      fechas: 'Del 1 al 4 de diciembre de 2026',
+      duracion: '4 días',
       participantes: '20 participantes con movilidad desde los territorios de las entidades socias, 10 de ellos con menos oportunidades',
       descripcion:
         'Aplica todo lo aprendido para diseñar propuestas políticas accesibles y ' +
