@@ -41,6 +41,8 @@ export interface Actividad {
   participantes: string;
   // Ruta del infopack dentro de public/, sin base: la ficha le pone el prefijo.
   infopack?: string;
+  // true cuando la actividad ya se ha hecho: la ficha la marca como «Celebrada».
+  celebrada?: boolean;
   descripcion: string;
 }
 
@@ -156,6 +158,7 @@ export const democraciaSinBarreras: Proyecto = {
       fechas: 'Del 1 al 4 de diciembre de 2026',
       duracion: '4 días',
       infopack: '/docs/d-win-infopack-foro.pdf',
+      celebrada: true,
       participantes: '20 participantes con movilidad desde los territorios de las entidades socias, 10 de ellos con menos oportunidades',
       descripcion:
         'Aplica todo lo aprendido para diseñar propuestas políticas accesibles y ' +

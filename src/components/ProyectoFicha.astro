@@ -67,6 +67,8 @@ const socias = proyecto.socios.filter((socio) => !/solicitante/i.test(socio.tipo
 // decirse con palabras y no dejarlo a la deduccion de quien cuente las tarjetas.
 const enSolitario = socias.length === 0;
 
+const hayCelebradas = proyecto.actividades.some((a) => a.celebrada);
+
 const descripcionMeta = `${proyecto.tituloCorto}: proyecto ${proyecto.accion} de ${site.name}, ${proyecto.fechasLabel.toLowerCase()}. ${proyecto.resumen}`
   .replace(/\s+/g, ' ')
   .slice(0, 300);
@@ -227,8 +229,9 @@ const jsonLd = {
           <span class="section-label">Qué se va a hacer</span>
           <h2 class="section-title" id="actividades-titulo">Actividades</h2>
           <p class="section-subtitle">
-            Ninguna se ha celebrado todavía: estas son las actividades aprobadas y
-            su planificación.
+            {hayCelebradas
+              ? 'Las que ya se han hecho llevan la marca «Celebrada». Las demás son las actividades aprobadas y su planificación.'
+              : 'Ninguna se ha celebrado todavía: estas son las actividades aprobadas y su planificación.'}
           </p>
         </div>
 
@@ -242,6 +245,7 @@ const jsonLd = {
               <div class="actividad-cabecera">
                 <span class="actividad-num">{String(i + 1).padStart(2, '0')}</span>
                 <span class="actividad-tipo">{actividad.tipo}</span>
+                {actividad.celebrada && <span class="badge badge-turquesa">Celebrada</span>}
               </div>
 
               <h3>{actividad.titulo}</h3>
