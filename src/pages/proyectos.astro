@@ -1,6 +1,6 @@
 ---
-// Listado de proyectos. Hoy son dos, los dos aprobados en la convocatoria 2026
-// ronda 1, y los dos siguen en marcha: no hay proyectos finalizados que separar
+// Listado de proyectos. Hoy son cuatro, aprobados en las dos rondas de la
+// convocatoria 2026, y ninguno ha terminado: no hay proyectos finalizados que separar
 // en un bloque de archivo, asi que la pagina es una sola rejilla ordenada por el
 // campo `orden` de cada ficha.
 import BaseLayout from '../layouts/BaseLayout.astro';
@@ -34,7 +34,7 @@ const jsonLd = {
 
 <BaseLayout
   title="Proyectos"
-  description="Los proyectos Erasmus+ de Estrella del Rif: «Democracia sin barreras» (D-Win, KA154) y «Melilla is Europe» (KA155), aprobados en la convocatoria 2026 ronda 1."
+  description="Los proyectos Erasmus+ de Estrella del Rif: «Democracia sin barreras» (D-Win) y «EU Voices», de participación juvenil, y «Melilla is Europe» y «Mirrors of Europe», de DiscoverEU."
   jsonLd={jsonLd}
   breadcrumbs={[
     { name: 'Inicio', url: '/' },
@@ -43,12 +43,12 @@ const jsonLd = {
 >
   <section class="page-hero" aria-label="Presentación de los proyectos">
     <div class="container page-hero-content">
-      <span class="badge badge-white fade-in">Convocatoria 2026, ronda 1</span>
+      <span class="badge badge-white fade-in">Convocatoria 2026</span>
       <h1 class="fade-in fade-in-delay-1">Proyectos</h1>
       <p class="fade-in fade-in-delay-2">
-        Dos proyectos de juventud aprobados y en marcha: uno de participación
-        democrática inclusiva a escala nacional y otro de movilidad europea para
-        jóvenes de Melilla. Cada ficha recoge los objetivos, las actividades
+        Cuatro proyectos de juventud aprobados, dos de participación democrática a
+        escala nacional y dos de movilidad europea para jóvenes de Melilla. Dos están
+        en marcha y los otros dos empiezan en 2027. Cada ficha recoge los objetivos, las actividades
         previstas y el seguimiento de lo que se vaya haciendo.
       </p>
     </div>
@@ -67,7 +67,7 @@ const jsonLd = {
       </ul>
 
       <p class="nota-financiacion fade-in fade-in-delay-3">
-        Los dos proyectos están financiados por el programa Erasmus+ Juventud a
+        Los cuatro proyectos están financiados por el programa Erasmus+ Juventud a
         través del INJUVE, la Agencia Nacional Española de la Juventud (ES02).
         Las cifras de subvención de cada uno se publican en
         {' '}<a href={`${base}/transparencia/`}>Transparencia</a>.

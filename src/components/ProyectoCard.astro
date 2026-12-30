@@ -1,5 +1,5 @@
 ---
-import type { Proyecto } from '../data/proyectos';
+import { ETIQUETA_ESTADO, type Proyecto } from '../data/proyectos';
 
 interface Props {
   proyecto: Proyecto;
@@ -25,7 +25,7 @@ const href = `${base}/proyectos/${proyecto.slug}/`;
     <div class="proyecto-cabecera">
       <span class:list={['badge', `badge-${proyecto.badgeColor}`]}>{proyecto.badge}</span>
       <span class:list={['estado', proyecto.estado]}>
-        {proyecto.estado === 'activo' ? 'En marcha' : 'Finalizado'}
+        {ETIQUETA_ESTADO[proyecto.estado]}
       </span>
     </div>
 

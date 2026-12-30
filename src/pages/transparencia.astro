@@ -2,7 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { site } from '../data/site';
 import { dominioActual } from '../lib/urls';
-import { democraciaSinBarreras, melillaIsEurope } from '../data/proyectos';
+import { democraciaSinBarreras, euVoices, melillaIsEurope, mirrorsOfEurope } from '../data/proyectos';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
@@ -65,8 +65,8 @@ const junta = [
   },
 ];
 
-// Subvenciones concedidas. Importes literales de las dos resoluciones de la
-// convocatoria 2026 ronda 1; el desglose por partidas es el del presupuesto
+// Subvenciones concedidas. Importes literales de las resoluciones de las
+// rondas 1 y 2 de la convocatoria 2026; el desglose por partidas es el del presupuesto
 // aprobado. No se redondea nada y no se publica ningun importe ejecutado,
 // porque todavia no hay ejecucion que declarar.
 //
@@ -97,6 +97,27 @@ const subvenciones = [
       { partida: 'Apoyo organizativo', importe: 1875 },
       { partida: 'Apoyo individual', importe: 12636 },
       { partida: 'Apoyo a la inclusión de la organización', importe: 1875 },
+    ],
+  },
+  {
+    proyecto: euVoices,
+    importe: 42425,
+    partidas: [
+      { partida: 'Gestión del proyecto', importe: 3500 },
+      { partida: 'Viaje estándar', importe: 4944 },
+      { partida: 'Viaje ecológico', importe: 12720 },
+      { partida: 'Apoyo individual', importe: 18386 },
+      { partida: 'Apoyo a la inclusión para organizaciones', importe: 2875 },
+    ],
+  },
+  {
+    proyecto: mirrorsOfEurope,
+    importe: 18592,
+    partidas: [
+      { partida: 'Pases de viaje', importe: 4860 },
+      { partida: 'Apoyo organizativo', importe: 1250 },
+      { partida: 'Apoyo individual', importe: 11232 },
+      { partida: 'Apoyo a la inclusión para organizaciones', importe: 1250 },
     ],
   },
 ];
@@ -193,7 +214,7 @@ const asuntoDocs = encodeURIComponent('Consulta sobre documentación institucion
 
       <p class="nota fade-in">
         La asociación no tiene acreditación Erasmus+ previa y es una entidad de nueva
-        incorporación a los fondos europeos: los dos proyectos de la convocatoria 2026 son
+        incorporación a los fondos europeos: los cuatro proyectos de la convocatoria 2026 son
         los primeros que gestiona.
       </p>
 
@@ -268,8 +289,8 @@ const asuntoDocs = encodeURIComponent('Consulta sobre documentación institucion
         <p class="section-label">Cuentas</p>
         <h2 class="section-title" id="financiacion">Financiación pública recibida</h2>
         <p class="section-subtitle">
-          Toda la financiación pública de la asociación procede de dos subvenciones de
-          Erasmus+ Juventud concedidas en la convocatoria 2026, ronda 1, por la Agencia
+          Toda la financiación pública de la asociación procede de cuatro subvenciones de
+          Erasmus+ Juventud concedidas en las rondas 1 y 2 de la convocatoria 2026 por la Agencia
           Nacional Española de la Juventud (INJUVE, código ES02). No hay otras
           subvenciones, ni públicas ni privadas.
         </p>
@@ -451,8 +472,8 @@ const asuntoDocs = encodeURIComponent('Consulta sobre documentación institucion
       <div class="prosa fade-in">
         <p>
           La asociación se constituyó en {site.founded} y no ha cerrado todavía ningún
-          ejercicio con subvenciones ejecutadas. Los dos proyectos empiezan en julio y
-          agosto de 2026 y terminan en 2027, así que el primer ejercicio con actividad
+          ejercicio con subvenciones ejecutadas. Los dos primeros proyectos empezaron en julio y
+          agosto de 2026 y los otros dos empiezan en 2027, así que el primer ejercicio con actividad
           subvencionada aún está en curso.
         </p>
         <p>

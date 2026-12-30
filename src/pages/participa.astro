@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { site } from '../data/site';
-import { democraciaSinBarreras, melillaIsEurope } from '../data/proyectos';
+import { democraciaSinBarreras, euVoices, melillaIsEurope, mirrorsOfEurope } from '../data/proyectos';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
@@ -54,7 +54,7 @@ const ofrecemos = [
 ];
 
 const pedimos = [
-  'Tener entre 18 y 30 años en «Democracia sin barreras» (D-Win), y entre 18 y 21 en «Melilla is Europe».',
+  'Tener entre 18 y 30 años en «Democracia sin barreras» (D-Win), entre 18 y 21 en «Melilla is Europe» y «Mirrors of Europe», y entre 14 y 17 en «EU Voices».',
   'Compromiso con el calendario completo de la actividad, incluidas las sesiones previas y las de evaluación.',
   'Disposición a trabajar en grupos diversos y en entornos multiculturales, con respeto por la diversidad.',
   'Voluntad de devolver algo a la ciudad: las dos actividades terminan en propuestas, materiales o acciones locales.',
@@ -123,7 +123,7 @@ const mailto = `mailto:${site.email}?subject=${asunto}`;
         <p class="section-label">Convocatorias</p>
         <h2 class="section-title" id="convocatorias">Las plazas se abren por proyecto</h2>
         <p class="section-subtitle">
-          Los dos proyectos aprobados en la convocatoria 2026 de Erasmus+ Juventud tienen
+          Los cuatro proyectos aprobados en la convocatoria 2026 de Erasmus+ Juventud tienen
           un número cerrado de plazas y un perfil de participante definido en la solicitud.
           Cada selección se anunciará antes de abrirse.
         </p>
@@ -170,6 +170,37 @@ const mailto = `mailto:${site.email}?subject=${asunto}`;
           </p>
           <a class="convocatoria-enlace" href={`${base}/proyectos/${melillaIsEurope.slug}/`}>
             Ver la ficha de {melillaIsEurope.tituloCorto}
+          </a>
+        </article>
+
+        <article class="card-plana convocatoria fade-in">
+          <span class:list={['badge', `badge-${euVoices.badgeColor}`]}>
+            {euVoices.badge}
+          </span>
+          <h3>{euVoices.tituloCorto}</h3>
+          <p class="convocatoria-plazas">De 14 a 17 años · toda España</p>
+          <p class="convocatoria-texto">
+            Una academia sobre Europa en Melilla, formación en debate en línea y una
+            simulación nacional del Parlamento Europeo en Madrid, con 40 plazas. {euVoices.fechasLabel}.
+          </p>
+          <a class="convocatoria-enlace" href={`${base}/proyectos/${euVoices.slug}/`}>
+            Ver la ficha de {euVoices.tituloCorto}
+          </a>
+        </article>
+
+        <article class="card-plana convocatoria fade-in">
+          <span class:list={['badge', `badge-${mirrorsOfEurope.badgeColor}`]}>
+            {mirrorsOfEurope.badge}
+          </span>
+          <h3>{mirrorsOfEurope.tituloCorto}</h3>
+          <p class="convocatoria-plazas">10 plazas · de 18 a 21 años · Melilla</p>
+          <p class="convocatoria-texto">
+            Dos grupos de viaje DiscoverEU de cinco personas por Madrid, Barcelona, París y
+            Estrasburgo, con preparación, una persona de apoyo y una acción local a la
+            vuelta. Dirigido a jóvenes con menos oportunidades. {mirrorsOfEurope.fechasLabel}.
+          </p>
+          <a class="convocatoria-enlace" href={`${base}/proyectos/${mirrorsOfEurope.slug}/`}>
+            Ver la ficha de {mirrorsOfEurope.tituloCorto}
           </a>
         </article>
       </div>

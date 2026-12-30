@@ -1,7 +1,7 @@
 // Fichas de los proyectos de Estrella del Rif.
 //
-// Todo el contenido de este fichero procede literalmente de los dos formularios
-// de solicitud aprobados en la convocatoria 2026 ronda 1 de Erasmus+ Juventud
+// Todo el contenido de este fichero procede de los formularios de solicitud
+// aprobados en la convocatoria 2026 (dos en la ronda 1 y dos en la ronda 2) de Erasmus+ Juventud
 // (agencia nacional ES02 - INJUVE) y del PIF 2026 de la asociacion. No se
 // inventa ni se redondea nada: si un dato no esta en esos documentos, no esta
 // aqui.
@@ -23,6 +23,13 @@
 // recoge ya el proyecto ajustado, no el de la solicitud. Las fechas y el lugar del
 // foro (1-4 de diciembre de 2026, Albergue Los Batanes de Rascafria) salen del
 // infopack del encuentro de noviembre de 2026, que cambia lo previsto en Getafe.
+
+// Texto visible de cada estado. 'aprobado' es concedido y sin empezar.
+export const ETIQUETA_ESTADO = {
+  aprobado: 'Aprobado',
+  activo: 'En marcha',
+  finalizado: 'Finalizado',
+} as const;
 
 export interface Actividad {
   id: string;
@@ -64,7 +71,7 @@ export interface Proyecto {
   fin: string;
   fechasLabel: string;
   duracion: string;
-  estado: 'activo' | 'finalizado';
+  estado: 'aprobado' | 'activo' | 'finalizado';
   ambito: string;
   badge: string;
   badgeColor: string;
@@ -513,7 +520,315 @@ export const melillaIsEurope: Proyecto = {
   orden: 2,
 };
 
-export const proyectos: Proyecto[] = [democraciaSinBarreras, melillaIsEurope];
+// ─────────────────────────────────────────────────────────────────────────────
+// KA154-YOU · EU Voices (convocatoria 2026, ronda 2)
+//
+// Sale de la solicitud enviada y del Anexo 1 del convenio. La Agencia Nacional no
+// financia el apoyo a eventos de la academia de debate, que es en linea, pero no
+// retira la actividad. No se dan dias exactos ni sedes: siguen siendo los
+// previstos en la solicitud y estan por confirmar.
+// ─────────────────────────────────────────────────────────────────────────────
+
+export const euVoices: Proyecto = {
+  slug: 'eu-voices',
+  titulo: 'EU Voices',
+  tituloCorto: 'EU Voices',
+  acronimo: 'EU-V',
+  programa: 'Erasmus+ Juventud',
+  accion: 'KA154-YOU · Actividades de participación juvenil',
+  convocatoria: 'Convocatoria 2026, ronda 2',
+  agencia: 'INJUVE, Agencia Nacional Española de la Juventud (ES02)',
+  inicio: '2027-02-01',
+  fin: '2027-08-31',
+  fechasLabel: 'Febrero a agosto de 2027',
+  duracion: '7 meses',
+  estado: 'aprobado',
+  ambito: 'Nacional, con encuentros en Melilla y Madrid',
+  badge: 'KA154 · Participación juvenil',
+  badgeColor: 'terracota',
+  resumen:
+    'Jóvenes de 14 a 17 años de distintas comunidades autónomas aprenden cómo ' +
+    'funciona la Unión Europea, entrenan el debate y participan en una simulación ' +
+    'nacional del Parlamento Europeo, que termina con un foro de diálogo con ' +
+    'responsables públicos.',
+  problema: [
+    'Muchos jóvenes tienen interés por participar, pero no conocen los mecanismos para hacerlo. Según el Eurobarómetro sobre juventud y democracia, el 64 % participa en organizaciones de la sociedad civil y solo el 46 % dice conocer las elecciones como vía de participación.',
+    'El proyecto se dirige a adolescentes que todavía no tienen edad para votar y les da un espacio para expresar sus opiniones y llevar propuestas a responsables políticos.',
+    'Las entidades juveniles y los centros educativos necesitan materiales abiertos para organizar por su cuenta una simulación del Parlamento Europeo.',
+  ],
+  objetivoGeneral:
+    'Acercar la democracia europea a jóvenes de 14 a 17 años mediante el aprendizaje ' +
+    'no formal, la cocreación y la participación experiencial.',
+  objetivosEspecificos: [
+    'Aumentar el conocimiento sobre la Unión Europea, sus instituciones y los mecanismos de participación democrática.',
+    'Desarrollar competencias de comunicación, oratoria, argumentación, pensamiento crítico, negociación y trabajo en equipo.',
+    'Capacitar a los jóvenes para identificar retos que les afectan y convertirlos en propuestas.',
+    'Reforzar su confianza para participar y dialogar con las instituciones, con oportunidades reales para jóvenes con menos oportunidades.',
+    'Dotar a las entidades socias de una metodología común y una guía abierta para organizar simulaciones del Parlamento Europeo.',
+  ],
+  destinatarios: [
+    'Jóvenes de 14 a 17 años de distintas comunidades autónomas, seleccionados por convocatoria pública.',
+    'Habrá plazas reservadas para alumnado de los centros educativos colaboradores y atención especial a jóvenes con menos oportunidades.',
+    'Entre 10 y 15 jóvenes de las entidades asumen tareas de diseño, facilitación y evaluación.',
+  ],
+  temas: [
+    'Participación democrática',
+    'Ciudadanía y valores europeos',
+    'Conocimiento de la Unión Europea',
+  ],
+  actividades: [
+    {
+      id: 'YPMOB01',
+      tipo: 'Encuentro presencial con movilidad',
+      titulo: 'Academia Europea',
+      lugar: 'Melilla',
+      fechas: 'Prevista para febrero de 2027',
+      duracion: '3 días',
+      participantes: '24 participantes, 10 de ellos con menos oportunidades',
+      descripcion:
+        'Tres módulos sobre Europa y ciudadanía, el funcionamiento de la Unión Europea ' +
+        'y la participación democrática, con dinámicas, debates y ejercicios prácticos.',
+    },
+    {
+      id: 'YPEVO02',
+      tipo: 'Actividad en línea',
+      titulo: 'Academia de debate y oratoria',
+      lugar: 'En línea',
+      duracion: '3 sesiones',
+      participantes: '56 participantes, 20 de ellos con menos oportunidades',
+      descripcion:
+        'Preparación para la simulación. Se trabajan el debate y la oratoria, el ' +
+        'funcionamiento de las comisiones, las enmiendas, los grupos políticos y la negociación.',
+    },
+    {
+      id: 'YPMOB03',
+      tipo: 'Encuentro presencial con movilidad',
+      titulo: 'Simulación Nacional del Parlamento Europeo y Foro de Diálogo Europeo',
+      lugar: 'Madrid',
+      fechas: 'Prevista para finales de junio de 2027',
+      duracion: '5 días',
+      participantes: '40 participantes, 13 de ellos con menos oportunidades',
+      descripcion:
+        'Durante cuatro días los participantes hacen de eurodiputados, forman grupos ' +
+        'políticos, debaten en comisión y votan sus resoluciones en pleno. El quinto ' +
+        'día las presentan en un foro con responsables públicos.',
+    },
+  ],
+  fases: [
+    {
+      mes: 'Mes 1',
+      titulo: 'Lanzamiento y selección',
+      objetivo: 'Abrir la convocatoria y formar el grupo.',
+      hitos: [
+        'Convocatoria pública con igualdad de oportunidades',
+        'Sesión inaugural en línea y evaluación inicial',
+        'Reunión de coordinación entre las entidades socias',
+      ],
+    },
+    {
+      mes: 'Primeros meses',
+      titulo: 'Formación',
+      objetivo: 'Conocer la Unión Europea y preparar la simulación.',
+      hitos: ['Academia Europea en Melilla', 'Academia de debate y oratoria en línea'],
+    },
+    {
+      mes: 'Mes 5',
+      titulo: 'Simulación y foro',
+      objetivo: 'Poner en práctica lo aprendido y dialogar con responsables públicos.',
+      hitos: [
+        'Simulación Nacional del Parlamento Europeo en Madrid',
+        'Foro de Diálogo Europeo',
+        'Lanzamiento de la Red de Jóvenes Embajadores',
+      ],
+    },
+    {
+      mes: 'Meses 6 y 7',
+      titulo: 'Resultados y evaluación',
+      objetivo: 'Publicar los resultados para que otras entidades los reutilicen.',
+      hitos: [
+        'Difusión de las resoluciones y las conclusiones del foro',
+        'Guía abierta para organizar una simulación del Parlamento Europeo',
+        'Evaluación final con jóvenes y entidades',
+      ],
+    },
+  ],
+  socios: [
+    {
+      nombre: 'Estrella del Rif',
+      tipo: 'Organización solicitante y coordinadora · organización juvenil',
+      pais: 'España (Melilla)',
+    },
+    { nombre: 'Equipo Europa', tipo: 'Organización socia · organización juvenil', pais: 'España (Madrid)' },
+    { nombre: 'IES La Senda', tipo: 'Organización socia · centro de educación secundaria', pais: 'España (Getafe)' },
+    { nombre: 'Asociación Cultural Estrellas del Sur', tipo: 'Organización socia · organización no gubernamental', pais: 'España (Córdoba)' },
+    { nombre: 'Asociación Juvenil Horizonte Rioja', tipo: 'Organización socia · organización no gubernamental', pais: 'España (Logroño)' },
+    { nombre: 'Club de Debate de la Universidad de Murcia', tipo: 'Organización socia · organización juvenil', pais: 'España (Murcia)' },
+  ],
+  resultados: [
+    'Resoluciones elaboradas y votadas por los participantes durante la simulación.',
+    'Guía abierta para que centros educativos y entidades organicen su propia simulación del Parlamento Europeo.',
+    'Red de Jóvenes Embajadores, para seguir compartiendo oportunidades de participación.',
+  ],
+  impacto: [
+    {
+      ambito: 'Jóvenes',
+      texto:
+        'Más conocimiento de la Unión Europea, mejores competencias de debate y negociación y más confianza para expresar opiniones y tratar con instituciones.',
+    },
+    {
+      ambito: 'Entidades',
+      texto:
+        'Una cooperación más estable entre entidades juveniles y centros educativos. Se espera que al menos el 80 % de las entidades quiera reutilizar la metodología.',
+    },
+  ],
+  orden: 3,
+};
+
+// ─────────────────────────────────────────────────────────────────────────────
+// KA155-YOU · Mirrors of Europe (convocatoria 2026, ronda 2)
+//
+// Aprobado sin recorte. El formulario dice 10 meses (marzo a diciembre de 2027) y
+// es lo que se publica. Las colaboraciones locales no se nombran hasta que esten
+// confirmadas por escrito.
+// ─────────────────────────────────────────────────────────────────────────────
+
+const viajeMirrors = {
+  tipo: 'Viaje grupal DiscoverEU',
+  lugar: 'Madrid, Barcelona, París y Estrasburgo',
+  duracion: '12 días de viaje',
+  participantes: '5 participantes y 1 persona acompañante',
+};
+
+export const mirrorsOfEurope: Proyecto = {
+  slug: 'mirrors-of-europe',
+  titulo: 'Mirrors of Europe',
+  tituloCorto: 'Mirrors of Europe',
+  acronimo: 'MoE',
+  programa: 'Erasmus+ Juventud',
+  accion: 'KA155-YOU · Acción de inclusión de DiscoverEU',
+  convocatoria: 'Convocatoria 2026, ronda 2',
+  agencia: 'INJUVE, Agencia Nacional Española de la Juventud (ES02)',
+  inicio: '2027-03-01',
+  fin: '2027-12-31',
+  fechasLabel: 'Marzo a diciembre de 2027',
+  duracion: '10 meses',
+  estado: 'aprobado',
+  ambito: 'Melilla y viajes por España y Francia',
+  badge: 'KA155 · DiscoverEU',
+  badgeColor: 'turquesa',
+  resumen:
+    'Diez jóvenes de Melilla de 18 a 21 años viajan en dos grupos por Madrid, ' +
+    'Barcelona, París y Estrasburgo. Salen con preguntas nacidas en su ciudad, las ' +
+    'comparan con otras realidades europeas y vuelven con una acción para Melilla.',
+  problema: [
+    'Desde Melilla hace falta una conexión adicional para llegar a la red de transporte del continente, lo que encarece y complica cualquier viaje por Europa.',
+    'El 43,7 % de la población de Melilla estaba en riesgo de pobreza o exclusión social, frente al 25,7 % en el conjunto de España (INE, Encuesta de Condiciones de Vida 2025).',
+    'Unos 30 jóvenes de la asociación participaron en la elección de la ruta y de los museos antes de presentar el proyecto.',
+  ],
+  objetivoGeneral:
+    'Facilitar que 10 jóvenes de Melilla con menos oportunidades viajen con DiscoverEU ' +
+    'con el apoyo que necesiten, desarrollen competencias prácticas e interculturales y ' +
+    'apliquen lo aprendido en su vida y en su comunidad.',
+  objetivosEspecificos: [
+    'Que cada participante asuma al menos dos tareas del viaje adaptadas a sus necesidades, como orientarse, llevar el presupuesto o tomar decisiones.',
+    'Que cada grupo complete al menos tres Misiones MIRROR, que parten de preguntas sobre Melilla y las contrastan con otras realidades europeas.',
+    'Que lo aprendido se reconozca con Youthpass y se aplique en una acción local y en un próximo paso personal.',
+    'Que la asociación pruebe sus métodos en el primer viaje e introduzca al menos tres mejoras en el segundo.',
+  ],
+  destinatarios: [
+    '10 jóvenes de Melilla de entre 18 y 21 años con menos oportunidades, en dos grupos de 5.',
+    'La selección será abierta y accesible, y valorará las barreras de cada persona.',
+    'Cada grupo viaja con una persona de apoyo de la asociación.',
+  ],
+  temas: [
+    'Inclusión de jóvenes con menos oportunidades',
+    'Aprendizaje intercultural',
+    'Autonomía y ciudadanía europea',
+  ],
+  actividades: [
+    {
+      ...viajeMirrors,
+      id: 'DEUIN1',
+      titulo: 'Mirrors of Europe I',
+      descripcion:
+        'Primer viaje. Incluye visitas al Museo Reina Sofía, al museo de historia de la ' +
+        'inmigración de París y una actividad en torno al Parlamento Europeo en ' +
+        'Estrasburgo. El grupo decide los horarios, el alojamiento y las tareas dentro de la ruta.',
+    },
+    {
+      ...viajeMirrors,
+      id: 'DEUIN2',
+      titulo: 'Mirrors of Europe II',
+      descripcion:
+        'Segundo viaje, con la misma ruta y otro grupo. Aplica las mejoras que salgan ' +
+        'de evaluar el primero.',
+    },
+  ],
+  fases: [
+    {
+      mes: 'Antes del viaje',
+      titulo: 'Preparación',
+      objetivo: 'Llegar al viaje con un plan propio y los apoyos acordados.',
+      hitos: [
+        'Plan individual de apoyo y aprendizaje',
+        'Seis bloques de preparación',
+        'Ensayo de autonomía en Melilla',
+      ],
+    },
+    {
+      mes: 'Durante el viaje',
+      titulo: 'Movilidad',
+      objetivo: 'Aprender viajando, con responsabilidades que crecen poco a poco.',
+      hitos: [
+        'Al menos tres Misiones MIRROR por grupo',
+        'Tareas de viaje repartidas entre los participantes',
+        'Seguimiento diario del bienestar y reflexión en grupo',
+      ],
+    },
+    {
+      mes: 'Después del viaje',
+      titulo: 'De vuelta en Melilla',
+      objetivo: 'Aplicar y compartir lo aprendido.',
+      hitos: [
+        'Reconocimiento del aprendizaje con Youthpass',
+        'Una acción local por grupo en los tres meses siguientes',
+        'Un próximo paso personal en formación, voluntariado o movilidad',
+      ],
+    },
+  ],
+  socios: [
+    {
+      nombre: 'Estrella del Rif',
+      tipo: 'Organización solicitante · organización juvenil',
+      pais: 'España (Melilla)',
+    },
+  ],
+  resultados: [
+    'Dos acciones locales dirigidas por los participantes, con al menos 25 asistentes previstos en cada una.',
+    'Un paquete de métodos MIRROR accesible, que se enviará a doce organizaciones.',
+    'Catorce publicaciones sobre el proceso antes, durante y después de los viajes.',
+  ],
+  impacto: [
+    {
+      ambito: 'Jóvenes',
+      texto:
+        'Más autonomía para viajar y decidir, y una mirada más crítica sobre la identidad, la diversidad y la pertenencia. Se espera que al menos 8 de los 10 participantes muestren avances.',
+    },
+    {
+      ambito: 'Asociación y Melilla',
+      texto:
+        'Un método probado para preparar movilidades inclusivas y oportunidades para que otros jóvenes de la ciudad conozcan DiscoverEU de primera mano.',
+    },
+  ],
+  orden: 4,
+};
+
+export const proyectos: Proyecto[] = [
+  democraciaSinBarreras,
+  melillaIsEurope,
+  euVoices,
+  mirrorsOfEurope,
+];
 
 export const proyectosPorSlug = new Map(proyectos.map((p) => [p.slug, p]));
 

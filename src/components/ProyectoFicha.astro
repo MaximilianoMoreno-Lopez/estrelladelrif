@@ -16,7 +16,7 @@ import Bitacora from './Bitacora.astro';
 import EUBanner from './EUBanner.astro';
 import { site } from '../data/site';
 import { idOrg } from '../lib/urls';
-import type { Proyecto } from '../data/proyectos';
+import { ETIQUETA_ESTADO, type Proyecto } from '../data/proyectos';
 
 interface Props {
   proyecto: Proyecto;
@@ -119,7 +119,7 @@ const jsonLd = {
         <div class="ficha-hero-meta fade-in">
           <span class="badge badge-white">{proyecto.badge}</span>
           <span class="ficha-estado">
-            {proyecto.estado === 'activo' ? 'En marcha' : 'Finalizado'}
+            {ETIQUETA_ESTADO[proyecto.estado]}
           </span>
         </div>
 
