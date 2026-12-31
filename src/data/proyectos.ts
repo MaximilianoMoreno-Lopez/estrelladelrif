@@ -352,6 +352,9 @@ export const democraciaSinBarreras: Proyecto = {
 // KA155-YOU · Accion de inclusion de DiscoverEU
 // ─────────────────────────────────────────────────────────────────────────────
 
+// La Agencia Nacional financia un solo viaje (convenio 2026-1-ES02-KA155-YOU-000396606,
+// presupuesto version 0003, 01/09/2026: DEUIN1, 5 participantes y 1 acompanante). La
+// solicitud pedia tres viajes y 15 jovenes; esta ficha recoge lo concedido.
 export const melillaIsEurope: Proyecto = {
   slug: 'melilla-is-europe',
   titulo: 'Melilla is Europe',
@@ -369,8 +372,8 @@ export const melillaIsEurope: Proyecto = {
   badge: 'KA155 · DiscoverEU',
   badgeColor: 'turquesa',
   resumen:
-    'Una experiencia de aprendizaje y viaje para 15 jóvenes de Melilla de 18 a 21 ' +
-    'años, en tres grupos de viaje DiscoverEU y un itinerario de seguimiento de seis ' +
+    'Una experiencia de aprendizaje y viaje para 5 jóvenes de Melilla de 18 a 21 ' +
+    'años, con un viaje en grupo DiscoverEU y un itinerario de seguimiento de seis ' +
     'meses que convierte el aprendizaje del viaje en acciones cívicas y ' +
     'profesionales en la ciudad.',
   problema: [
@@ -381,11 +384,11 @@ export const melillaIsEurope: Proyecto = {
     'Muchos jóvenes de Melilla viven una crisis de identidad y se sienten periféricos respecto a lo que pasa en Europa y a las oportunidades europeas.',
   ],
   objetivoGeneral:
-    'Empoderar a la juventud de Melilla a través de tres viajes grupales DiscoverEU ' +
+    'Empoderar a la juventud de Melilla a través de un viaje en grupo DiscoverEU ' +
     'y un itinerario de seguimiento de seis meses que transforma el aprendizaje del ' +
     'viaje en acción cívica y profesional en la ciudad.',
   objetivosEspecificos: [
-    'Ofrecer a 15 jóvenes de Melilla de 18 a 21 años la oportunidad de explorar países europeos, entender sus raíces, reforzar su conexión con Europa y desarrollar competencias transversales para su futuro personal y profesional.',
+    'Ofrecer a 5 jóvenes de Melilla de 18 a 21 años la oportunidad de explorar países europeos, entender sus raíces, reforzar su conexión con Europa y desarrollar competencias transversales para su futuro personal y profesional.',
     'Transformar su capacidad de encontrar soluciones para su futuro ampliando horizontes mediante actividades de reflexión, intercambio de conocimiento y visitas a entidades europeas de toma de decisiones.',
     'Dotarles de conocimiento, mentalidad emprendedora, herramientas e ideas para aumentar sus posibilidades profesionales y diversificar y mejorar su ciudad.',
     'Conectarles con los valores de la democracia y reforzar su ciudadanía europea mediante el contacto con culturas distintas y la creación de una red por Europa.',
@@ -393,10 +396,10 @@ export const melillaIsEurope: Proyecto = {
     'Elaborar el portfolio digital «Melilla is Europe» con el itinerario del viaje, el conocimiento recogido en las entidades visitadas y la experiencia compartida de los participantes.',
   ],
   destinatarios: [
-    '15 jóvenes de Melilla de entre 18 y 21 años, repartidos en tres grupos de viaje de 5 participantes cada uno.',
+    '5 jóvenes de Melilla de entre 18 y 21 años, que viajan en un mismo grupo.',
     'Todos son jóvenes con menos oportunidades: muchos o todos viajan por primera vez o no tienen experiencia previa en movilidad europea.',
     'Afrontan barreras geográficas, económicas, sociales, culturales y educativas, agravadas por la lejanía de la ciudad.',
-    'Cada grupo viaja acompañado de una persona de apoyo con perfil de trabajo con juventud.',
+    'El grupo viaja acompañado de una persona de apoyo con perfil de trabajo con juventud.',
   ],
   temas: [
     'Inclusión de jóvenes con menos oportunidades',
@@ -407,43 +410,17 @@ export const melillaIsEurope: Proyecto = {
     {
       id: 'DEUIN1',
       tipo: 'Viaje grupal DiscoverEU',
-      titulo: 'Melilla is Europe I',
+      titulo: 'Viaje «Melilla is Europe»',
       lugar: 'Europa',
       duracion: '9 días de viaje',
       participantes: '5 participantes y 1 persona acompañante',
       descripcion:
-        'Primer grupo de viaje. El itinerario se codefine con los participantes en ' +
+        'El itinerario se codefine con los participantes en ' +
         'torno a hitos fijos: visita al Parlamento Europeo, parlamentos nacionales, ' +
         'centros juveniles y museos de historia y cultura. Cada día incluye ' +
         'dinamizador conducido por los participantes, control diario, actividad ' +
         'principal, actividad de exploración de la ciudad, sesión de repaso y círculo ' +
         'final de reflexión.',
-    },
-    {
-      id: 'DEUIN2',
-      tipo: 'Viaje grupal DiscoverEU',
-      titulo: 'Melilla is Europe II',
-      lugar: 'Europa',
-      duracion: '9 días de viaje',
-      participantes: '5 participantes y 1 persona acompañante',
-      descripcion:
-        'Segundo grupo de viaje, con la misma estructura de aprendizaje: ciclo de ' +
-        'Kolb (hacer, reflexionar, conceptualizar, aplicar), visitas de estudio, ' +
-        'debates, intercambio entre iguales y talleres. Los contenidos de democracia y ' +
-        'emprendimiento se apoyan en el Youth Participation Toolkit y en EntreComp.',
-    },
-    {
-      id: 'DEUIN3',
-      tipo: 'Viaje grupal DiscoverEU',
-      titulo: 'Melilla is Europe III',
-      lugar: 'Europa',
-      duracion: '9 días de viaje',
-      participantes: '5 participantes y 1 persona acompañante',
-      descripcion:
-        'Tercer grupo de viaje. Como en los dos anteriores, la actividad avanza de un ' +
-        'acompañamiento alto al principio a una dinámica conducida por los propios ' +
-        'participantes, para reforzar su toma de decisiones, responsabilidad, confianza ' +
-        'y autonomía.',
     },
   ],
   fases: [
@@ -479,7 +456,7 @@ export const melillaIsEurope: Proyecto = {
         'Convertir la experiencia del viaje en acción local y en resultados compartidos.',
       hitos: [
         'Sesiones de reflexión y reconocimiento de competencias con Youthpass',
-        'Tres sesiones de difusión conducidas por los participantes en centros educativos de Melilla, una por grupo',
+        'Sesión de difusión conducida por los participantes en un centro educativo de Melilla',
         'Portfolio digital «Melilla is Europe»',
         'Evento público final «DiscoverEU Youth Day»',
       ],
@@ -494,8 +471,8 @@ export const melillaIsEurope: Proyecto = {
   ],
   resultados: [
     'Portfolio digital «Melilla is Europe»: un libro electrónico con el itinerario, los resultados de aprendizaje, las visitas de estudio, el conocimiento recogido en las entidades visitadas y los testimonios de los participantes. Alcance previsto: 50 organizaciones y 200 personas.',
-    'Evento público final «DiscoverEU Youth Day», que reúne a los tres grupos de viaje con la comunidad local, entidades y responsables públicos.',
-    'Tres sesiones de difusión conducidas por los participantes en centros educativos de Melilla, con 20 jóvenes en cada una, 60 en total.',
+    'Evento público final «DiscoverEU Youth Day», que reúne al grupo de viaje con la comunidad local, entidades y responsables públicos.',
+    'Sesión de difusión conducida por los participantes en un centro educativo de Melilla, con 20 jóvenes.',
     'Difusión digital de los propios participantes (publicaciones, vídeos, testimonios), con una huella prevista de 15.000 visualizaciones.',
   ],
   impacto: [

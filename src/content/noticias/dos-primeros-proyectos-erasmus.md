@@ -37,10 +37,10 @@ el diálogo con responsables públicos.
 ## Melilla is Europe (KA155)
 
 **Melilla is Europe** es una acción KA155 de DiscoverEU dirigida a la inclusión,
-y se extiende de julio de 2026 a junio de 2027. Participan 15 jóvenes de Melilla
-de entre 18 y 21 años, organizados en tres grupos de viaje por Europa con el
-pase de viaje de DiscoverEU. Los viajes se preparan con antelación y van
-seguidos de un itinerario de seis meses en la ciudad, para que lo aprendido
+y se extiende de julio de 2026 a junio de 2027. Participan 5 jóvenes de Melilla
+de entre 18 y 21 años, que viajan en grupo por Europa con el
+pase de viaje de DiscoverEU. El viaje se prepara con antelación y va
+seguido de un itinerario de seis meses en la ciudad, para que lo aprendido
 fuera se traduzca en acción cívica y profesional en Melilla.
 
 La acción responde a una situación concreta: Melilla no tiene conexión terrestre
